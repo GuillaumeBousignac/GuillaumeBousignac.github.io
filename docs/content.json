@@ -1,0 +1,261 @@
+{
+  "_note": "Source unique des contenus. Tout ce qui est ici vient du brief ou du CV de Guillaume Bousignac. Ne rien ajouter sans validation.",
+  "identity": {
+    "name": "Guillaume Bousignac",
+    "shortName": "G. Bousignac",
+    "role": "Développeur IA",
+    "city": "Lyon, France",
+    "school": "Epitech Lyon",
+    "email": "guillaume.bousignac@gmail.com",
+    "linkedin": "https://linkedin.com/in/guillaume-bousignac",
+    "github": "https://github.com/GuillaumeBousignac",
+    "cvFile": "/cv-guillaume-bousignac.pdf",
+    "cvLabel": "Télécharger le CV"
+  },
+  "nav": [
+    { "label": "Accueil", "to": "/" },
+    { "label": "Projets", "to": "/projets" },
+    { "label": "À propos", "to": "/a-propos" },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "home": {
+    "overline": "Bachelor Intelligence Artificielle · Epitech Lyon",
+    "intro": "Je conçois des assistants et des agents IA qui s'intègrent à de vrais outils : portails métier, fichiers Excel, messagerie. Durant mon stage à la DSI d'APICIL (été 2026), j'en ai développé quatre pour le portail interne.",
+    "actions": {
+      "projects": "Voir mes projets",
+      "cv": "Télécharger le CV",
+      "contact": "Me contacter →"
+    },
+    "portraitAlt": "Portrait de Guillaume Bousignac",
+    "portraitCaption": ["Lyon, France", "Epitech Lyon"],
+    "reperes": [
+      { "label": "Formation", "value": "Bachelor IA, Epitech Lyon", "detail": "depuis septembre 2025" },
+      { "label": "Expérience", "value": "Stage à la DSI d'APICIL", "detail": "1er juin – 28 août 2026" },
+      { "label": "Spécialité", "value": "Développement IA", "detail": "agents, modèles, applications" },
+      { "label": "Outils", "value": "React · TypeScript · Node.js", "detail": "Python · MCP" }
+    ],
+    "featuredTitle": "Réalisations choisies",
+    "featuredLink": "Tous les projets →",
+    "workTitle": "Ce sur quoi je travaille",
+    "work": [
+      { "n": "01", "title": "Agents IA et MCP", "text": "Concevoir des agents capables d'agir sur des outils existants, comme l'agent Excel développé chez APICIL." },
+      { "n": "02", "title": "Intégration de modèles", "text": "Intégrer des modèles IA dans des applications concrètes, avec un cadre de conformité quand le contexte l'exige." },
+      { "n": "03", "title": "Applications web", "text": "React et TypeScript côté interface, Node.js côté serveur." },
+      { "n": "04", "title": "Interfaces et usages", "text": "Penser l'expérience autour du modèle : l'interface décide de ce que l'IA apporte vraiment." }
+    ],
+    "closing": "Un projet, une idée, une collaboration ?",
+    "closingButton": "Me contacter"
+  },
+  "projects": [
+    {
+      "slug": "apicil",
+      "order": 1,
+      "kind": "stage",
+      "label": "01 · Stage — DSI, APICIL",
+      "title": "Assistants agentiques du portail Gaïa",
+      "summary": "Quatre assistants intégrés au portail interne : comptes rendus de tests, renommage de conversations, agent Excel via MCP, rédaction de mails et courriers.",
+      "context": "Stage de trois mois à la DSI, du 1er juin au 28 août 2026.",
+      "objective": "Intégrer au portail interne plusieurs assistants et systèmes agentiques utiles au quotidien : tests, conversations, fichiers Excel, courriers.",
+      "tags": ["Agents IA", "MCP", "LLM", "Excel"],
+      "visual": "apicil",
+      "hasDetail": true,
+      "detail": {
+        "overline": "Stage · DSI APICIL · 1er juin – 28 août 2026",
+        "intro": "Conception, développement et recette d'assistants IA intégrés au portail interne d'APICIL, pendant trois mois à la direction des systèmes d'information.",
+        "visualNote": "Schéma de principe. Les captures de l'interface seront ajoutées avec l'accord d'APICIL.",
+        "contextText": "La DSI d'APICIL développe un portail interne, Gaïa, qui accueille des assistants et des agents IA. Mon rôle : concevoir, développer et recetter plusieurs de ces assistants, pour appliquer l'IA à des tâches concrètes.",
+        "deliverables": [
+          { "n": "01", "title": "Comptes rendus de tests", "text": "Un assistant qui aide à rédiger les comptes rendus de tests." },
+          { "n": "02", "title": "Renommage des conversations", "text": "Renommage automatique des conversations avec les agents IA." },
+          { "n": "03", "title": "Agent Excel", "text": "Un agent qui utilise MCP pour effectuer des opérations sur des fichiers Excel, notamment la création de feuilles de calcul complexes à visée métier." },
+          { "n": "04", "title": "Mails et courriers", "text": "Rédaction et reformulation de courriers et d'e-mails clients, dans un cadre de conformité légale (CNIL, RGPD, Code des Assurances) et métier." }
+        ],
+        "research": "En parallèle, des recherches sur les technologies d'OCR et de génération d'images pour la plateforme IA du Groupe APICIL.",
+        "sheet": [
+          { "label": "Rôle", "value": "Stagiaire développeur IA" },
+          { "label": "Structure", "value": "DSI, APICIL — Lyon" },
+          { "label": "Période", "value": "1er juin – 28 août 2026" },
+          { "label": "Intégration", "value": "Portail interne Gaïa" }
+        ],
+        "sheetTags": ["Agents IA", "MCP", "LLM", "Excel"],
+        "takeaway": "Cette expérience a confirmé mon intérêt pour les solutions qui intègrent l'IA dans des applications concrètes."
+      }
+    },
+    {
+      "slug": "electra",
+      "order": 2,
+      "kind": "perso",
+      "label": "02 · Projet personnel · en cours",
+      "title": "Electra",
+      "summary": "Mod Minecraft technologique : un système électrique complet pour produire, transporter et stocker l'énergie dans le jeu.",
+      "context": "Projet personnel, en cours.",
+      "objective": "Câbles qui relient les machines, réseau électrique et mécanismes d'automatisation.",
+      "tags": ["Java", "NeoForge 1.21.1"],
+      "visual": "electra",
+      "hasDetail": true,
+      "detail": null
+    },
+    {
+      "slug": "storm-chasing",
+      "order": 3,
+      "kind": "perso",
+      "label": "03 · Projet personnel · concept",
+      "title": "Storm Chasing",
+      "summary": "Concept de jeu de simulation de chasse aux orages.",
+      "context": "Projet personnel, au stade de concept.",
+      "objective": "Le projet explore la conception d'un moteur de jeu indépendant en C++.",
+      "tags": ["C++", "Moteur de jeu"],
+      "visual": "storm",
+      "hasDetail": true,
+      "detail": null
+    },
+    {
+      "slug": "arzmania",
+      "order": 4,
+      "kind": "perso",
+      "label": "Autre réalisation",
+      "title": "Arzmania",
+      "summary": "Site web interactif autour d'un RPG, avec une interface responsive (panneau flottant sur ordinateur, panneau coulissant sur mobile) et un bot dédié à un jeu de cartes à collectionner. HTML, CSS, JavaScript.",
+      "tags": ["HTML", "CSS", "JavaScript"],
+      "visual": null,
+      "hasDetail": false,
+      "detail": null,
+      "_note": "Présent dans le CV, absent du brief. À valider."
+    }
+  ],
+  "projectsPage": {
+    "overline": "Projets",
+    "title": "Des agents en entreprise, un mod, un moteur de jeu.",
+    "intro": "Trois réalisations principales : un stage consacré à l'IA appliquée, puis deux projets personnels plus techniques.",
+    "filters": [
+      { "id": "tous", "label": "Tous" },
+      { "id": "stage", "label": "Stage" },
+      { "id": "perso", "label": "Projets personnels" }
+    ],
+    "detailLink": "Présentation détaillée →",
+    "closing": "Un projet vous intéresse ? Discutons-en."
+  },
+  "about": {
+    "overline": "À propos",
+    "title": "Étudiant en IA, développeur de solutions concrètes.",
+    "paragraphs": [
+      "Je suis en Bachelor Intelligence Artificielle à Epitech Lyon, et je me spécialise progressivement dans le développement IA.",
+      "Mon travail porte sur les agents IA, l'intégration de modèles et les applications qui les entourent, en React, TypeScript et Node.js. Ce qui m'intéresse, c'est le moment où un modèle devient utile à quelqu'un, dans un outil qu'il utilise déjà.",
+      "À l'été 2026, mon stage à la DSI d'APICIL m'a permis de le faire pour de vrai, avec des assistants intégrés à un portail interne."
+    ],
+    "approachTitle": "Ma manière de travailler",
+    "approach": [
+      { "title": "Partir du problème", "text": "Une approche orientée résolution de problèmes : le modèle vient après le besoin." },
+      { "title": "Concevoir, développer, recetter", "text": "Je suis le travail de bout en bout, jusqu'à la recette, en méthode Agile / Scrum." },
+      { "title": "Soigner l'interface", "text": "La conception d'interfaces fait partie de mon métier : c'est elle qui rend l'IA utilisable." }
+    ],
+    "approachNote": "Rédigé à partir du seul CV : à relire et corriger par Guillaume.",
+    "techTitle": "Technologies",
+    "technologies": [
+      { "label": "Langages", "items": "Python · Java · C++ · SQL · TypeScript · JavaScript" },
+      { "label": "Web", "items": "React · Node.js · Express.js · HTML5 · CSS3" },
+      { "label": "IA", "items": "LLM · Agents IA · RAG · MCP · PyTorch · Scikit-learn · Hugging Face" },
+      { "label": "Données", "items": "PostgreSQL · MongoDB · SQLite" },
+      { "label": "Outils", "items": "Git · Docker · Langflow" },
+      { "label": "Langues", "items": "Français (C2) · Anglais (B2)" }
+    ],
+    "closing": "Parlons de votre projet.",
+    "timelineTitle": "Parcours",
+    "timelineReplay": "Rejouer la frise ↻",
+    "timelinePrev": "← Précédent",
+    "timelineNext": "Suivant →"
+  },
+  "parcours": [
+    { "period": "2021 – 2023", "short": "Bac STI2D", "detailPeriod": "2021 – 2023", "title": "Baccalauréat technologique STI2D", "text": "Lycée Louis Armand, Gleizé. Le point de départ : une filière technologique qui mène à l'informatique.", "link": null },
+    { "period": "Sept. 2025", "short": "Epitech", "detailPeriod": "Depuis septembre 2025", "title": "Bachelor Intelligence Artificielle", "text": "Epitech Lyon. Formation en informatique centrée sur l'intelligence artificielle, le développement de logiciels et la data.", "link": null },
+    { "period": "Été 2026", "short": "APICIL", "detailPeriod": "1er juin – 28 août 2026", "title": "Stage à la DSI d'APICIL", "text": "Quatre assistants et systèmes agentiques intégrés au portail interne Gaïa, de la conception à la recette.", "link": { "label": "Voir le projet →", "to": "/projets/apicil" } },
+    { "period": "Aujourd'hui", "short": "2e année", "detailPeriod": "Aujourd'hui", "title": "Deuxième année de Bachelor IA", "text": "Toujours à Epitech Lyon, avec deux projets personnels : Electra, un mod Minecraft en cours, et Storm Chasing, un concept de simulation autour d'un moteur de jeu en C++.", "link": { "label": "Voir les projets →", "to": "/projets" } }
+  ],
+  "contact": {
+    "overline": "Contact",
+    "title": "Parlons d'IA appliquée.",
+    "intro": "Une question, un projet, une collaboration : un message par e-mail ou LinkedIn est le moyen le plus direct.",
+    "rows": [
+      { "label": "E-mail", "value": "guillaume.bousignac@gmail.com", "href": "mailto:guillaume.bousignac@gmail.com", "arrow": "→" },
+      { "label": "LinkedIn", "value": "linkedin.com/in/guillaume-bousignac", "href": "https://linkedin.com/in/guillaume-bousignac", "arrow": "→" },
+      { "label": "GitHub", "value": "github.com/GuillaumeBousignac", "href": "https://github.com/GuillaumeBousignac", "arrow": "→" },
+      { "label": "Curriculum vitae", "value": "Télécharger le CV (PDF)", "href": "/cv-guillaume-bousignac.pdf", "arrow": "↓" }
+    ]
+  },
+  "footer": { "left": "© 2026 Guillaume Bousignac", "right": "Lyon · Epitech" },
+  "seo": {
+    "siteTitle": "Guillaume Bousignac — Développeur IA",
+    "description": "Portfolio de Guillaume Bousignac, étudiant en Bachelor Intelligence Artificielle à Epitech Lyon : agents IA, intégration de modèles, applications web.",
+    "pages": {
+      "/": "Guillaume Bousignac — Développeur IA",
+      "/projets": "Projets — Guillaume Bousignac",
+      "/projets/apicil": "Assistants agentiques du portail Gaïa — Guillaume Bousignac",
+      "/a-propos": "À propos — Guillaume Bousignac",
+      "/contact": "Contact — Guillaume Bousignac"
+    },
+    "titleSuffix": " — Guillaume Bousignac",
+    "siteUrl": "https://guillaumebousignac.github.io",
+    "_siteUrlNote": "Domaine non décidé : adresse GitHub Pages du dépôt par défaut. À remplacer quand l'hébergement sera choisi."
+  },
+  "ui": {
+    "_note": "Textes d'interface repris de la maquette (libellés, aides à l'accessibilité, schémas). Aucun fait nouveau.",
+    "skipLink": "Aller au contenu",
+    "navLabel": "Navigation principale",
+    "homeLinkLabel": "G. Bousignac, accueil",
+    "contactButton": "Me contacter",
+    "provisional": "Visuel provisoire",
+    "todo": "À compléter",
+    "projectsFilterLabel": "Filtrer les projets",
+    "contextLabel": "Contexte.",
+    "objectiveLabel": "Objectif.",
+    "backToProjects": "← Tous les projets",
+    "returnToProjects": "← Retour aux projets",
+    "detailSections": {
+      "context": "Contexte et objectif",
+      "deliverables": "Réalisations",
+      "research": "Recherches",
+      "technologies": "Technologies",
+      "takeaway": "Ce que j'en retiens",
+      "sheetLabel": "Fiche du projet"
+    },
+    "aboutProjectsButton": "Voir les projets",
+    "timeline": {
+      "label": "Étapes du parcours",
+      "stepAria": "Étape {n} : {title}",
+      "prevAria": "Étape précédente",
+      "nextAria": "Étape suivante"
+    },
+    "notFound": {
+      "seoTitle": "Page introuvable — Guillaume Bousignac",
+      "overline": "Erreur 404",
+      "title": "Page introuvable.",
+      "text": "Cette page n'existe pas ou a été déplacée.",
+      "link": "Retour à l'accueil"
+    },
+    "visuals": {
+      "apicil": {
+        "aria": "Schéma : le portail Gaïa relié à quatre assistants",
+        "portal": "Portail interne Gaïa",
+        "portalMedium": "Portail Gaïa",
+        "portalShort": "Gaïa",
+        "items": [
+          "Assistant de comptes rendus de tests",
+          "Renommage des conversations avec les agents",
+          "Agent Excel · opérations via MCP",
+          "Rédaction et reformulation de mails et courriers"
+        ],
+        "itemsMedium": ["Comptes rendus de tests", "Renommage des conversations", "Agent Excel · MCP", "Mails et courriers"],
+        "itemsShort": ["Comptes rendus", "Renommage", "Agent Excel · MCP", "Mails et courriers"]
+      },
+      "electra": {
+        "aria": "Schéma : générateurs, câbles et stockage d'un réseau électrique",
+        "production": "Production",
+        "storage": "Stockage",
+        "machine": "Machine"
+      },
+      "storm": {
+        "aria": "Illustration : nuage d'orage au-dessus d'un horizon"
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+.footer {
+  margin-top: 72px;
+  padding-bottom: calc(72px + var(--bottom-nav-space));
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--text-2);
+}
+
+/* Après le bloc de contact de fin, son filet suffit (maquette). */
+:global(body:has([data-closing-cta])) .footer {
+  margin-top: 72px;
+}
+
+:global(body:has([data-closing-cta])) .inner {
+  padding-top: 0;
+  border-top: 0;
+}
+
+@media (max-width: 820px) {
+  .footer {
+    margin-top: 48px;
+    padding-bottom: calc(32px + var(--bottom-nav-space));
+  }
+  .inner {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 820px) {
+  :global(body:has([data-closing-cta])) .footer {
+    margin-top: 48px;
+  }
+}

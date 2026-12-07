@@ -1,0 +1,9 @@
+.todo {
+  margin: 16px 0 0;
+  padding: 10px 14px;
+  border: 1px dashed #c8a46d;
+  border-radius: var(--radius-tag);
+  color: #e5c995;
+  font-size: 14px;
+  line-height: 1.4;
+}

@@ -1,0 +1,22 @@
+.wrap {
+  padding-top: 88px;
+  min-height: 50vh;
+}
+
+.wrap > :first-child {
+  margin-bottom: 24px;
+}
+
+.text {
+  margin-top: 28px;
+}
+
+.button {
+  margin-top: 40px;
+}
+
+@media (max-width: 820px) {
+  .wrap {
+    padding-top: 48px;
+  }
+}

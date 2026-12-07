@@ -1,0 +1,55 @@
+.halo {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(var(--halo), var(--halo-alpha)), rgba(var(--halo), 0));
+}
+
+.home {
+  --halo-alpha: 0.2;
+  top: -120px;
+  right: -160px;
+  width: 900px;
+  height: 900px;
+}
+
+.projects,
+.detail {
+  --halo-alpha: 0.14;
+  top: -200px;
+  left: -200px;
+  width: 800px;
+  height: 800px;
+}
+
+.detail {
+  left: auto;
+  right: -240px;
+}
+
+.about {
+  --halo-alpha: 0.16;
+  top: -160px;
+  right: -200px;
+  width: 820px;
+  height: 820px;
+}
+
+.contact {
+  --halo-alpha: 0.22;
+  top: 80px;
+  right: -120px;
+  width: 900px;
+  height: 900px;
+}
+
+@media (max-width: 820px) {
+  .halo {
+    top: -80px;
+    right: -200px;
+    left: auto;
+    width: 560px;
+    height: 560px;
+  }
+}

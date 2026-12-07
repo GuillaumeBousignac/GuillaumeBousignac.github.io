@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Accueil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+body{margin:0;background:#14171B}
+a{text-decoration:none;color:inherit}
+.nl{transition:color .2s,background .2s}.nl:hover{color:#ECEEF0;background:rgba(255,255,255,.08)}
+.lnk{transition:color .2s}.lnk:hover{color:#6DB4C8}
+.btn{transition:background .2s,border-color .2s}.btn:hover{border-color:#6DB4C8}.btn1:hover{background:#8CC6D7}
+.card{transition:border-color .25s,transform .25s}.card:hover{border-color:#44505A;transform:translateY(-2px)}
+.row{transition:background .25s}.row:hover{background:#181C21}
+.up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.up{animation:none}.card{transition:none}}
+</style>
+</helmet>
+<div style="background:#14171B;color:#ECEEF0;font-family:'Inter',system-ui,sans-serif;overflow:clip;position:relative">
+<div style="position:sticky;top:0;z-index:30;height:3px;margin-bottom:-3px"><div style="{{barStyle}}"></div></div>
+<div style="position:absolute;top:-120px;right:-160px;width:900px;height:900px;background:radial-gradient(closest-side,rgba(77,148,168,.20),rgba(77,148,168,0));pointer-events:none"></div>
+
+<!-- NAV -->
+<div style="position:sticky;top:20px;z-index:10;display:flex;justify-content:center;padding:20px 24px 0">
+<nav aria-label="Navigation principale" style="display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%;box-sizing:border-box;padding:8px 8px 8px 28px;border-radius:999px;background:rgba(36,41,48,.55);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 10px 30px rgba(0,0,0,.35)">
+<a href="Main.dc.html" style="font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:24px;line-height:1;white-space:nowrap">G. Bousignac</a>
+<div style="display:flex;gap:4px;flex-wrap:wrap;font-size:15px;color:#A3ABB5">
+<a class="nl" href="Main.dc.html" style="padding:10px 16px;border-radius:999px;color:#ECEEF0;background:rgba(255,255,255,.10)">Accueil</a>
+<a class="nl" href="Projets.dc.html" style="padding:10px 16px;border-radius:999px">Projets</a>
+<a class="nl" href="Apropos.dc.html" style="padding:10px 16px;border-radius:999px">À propos</a>
+<a class="nl" href="Contact.dc.html" style="padding:10px 16px;border-radius:999px">Contact</a>
+</div>
+<a class="btn btn1" href="#" style="padding:10px 18px;border-radius:999px;background:#6DB4C8;color:#0F1418;font-weight:600;font-size:15px;white-space:nowrap">Télécharger le CV</a>
+</nav>
+</div>
+
+<!-- HERO -->
+<section style="max-width:1280px;margin:0 auto;padding:72px 64px 0;display:flex;flex-wrap:wrap;gap:64px;align-items:flex-end;position:relative">
+<div class="up" style="flex:1 1 560px;min-width:0">
+<div style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#6DB4C8;margin-bottom:28px">Bachelor Intelligence Artificielle · Epitech Lyon</div>
+<h1 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:92px;line-height:.95;letter-spacing:-.015em">Guillaume<br>Bousignac</h1>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:36px;color:#6DB4C8;margin-top:20px">Développeur IA</div>
+<p style="margin:32px 0 0;max-width:560px;font-size:20px;line-height:1.55;color:#A3ABB5">Je conçois des assistants et des agents IA qui s'intègrent à de vrais outils : portails métier, fichiers Excel, messagerie. Cet été, j'en ai développé quatre pour le portail interne d'APICIL.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:40px">
+<a class="btn btn1" href="Projets.dc.html" style="padding:16px 26px;border-radius:10px;background:#6DB4C8;color:#0F1418;font-weight:600;font-size:16px;border:1px solid #6DB4C8">Voir mes projets</a>
+<a class="btn" href="#" style="padding:16px 26px;border-radius:10px;border:1px solid #3A414A;font-size:16px">Télécharger le CV</a>
+<a class="btn lnk" href="Contact.dc.html" style="padding:16px 10px;font-size:16px;color:#A3ABB5">Me contacter →</a>
+</div>
+</div>
+<div class="up" style="flex:0 1 400px;min-width:280px;position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;border:1px solid #2B3037;animation-delay:.12s">
+<img src="/_blob/5b2cb5a0debd2f1e6e6647ffb3c17955" alt="Portrait de Guillaume Bousignac" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;filter:grayscale(.25) contrast(1.05) brightness(.78)">
+<div style="position:absolute;left:16px;right:16px;bottom:16px;padding:14px 18px;border-radius:12px;background:rgba(30,35,41,.5);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;font-size:14px">
+<span>Lyon, France</span><span style="color:#A3ABB5">Epitech Lyon</span>
+</div>
+</div>
+</section>
+
+<!-- REPÈRES -->
+<section style="max-width:1280px;margin:96px auto 0;padding:0 64px">
+<div style="display:flex;flex-wrap:wrap;border-top:1px solid #2B3037;border-bottom:1px solid #2B3037">
+<div style="flex:1 1 240px;padding:28px 24px 28px 0"><div style="font-size:13px;color:#A3ABB5;margin-bottom:8px">Formation</div><div style="font-size:17px;line-height:1.4">Bachelor IA, Epitech Lyon<br><span style="color:#A3ABB5">depuis septembre 2025</span></div></div>
+<div style="flex:1 1 240px;padding:28px 24px;border-left:1px solid #2B3037"><div style="font-size:13px;color:#A3ABB5;margin-bottom:8px">Expérience</div><div style="font-size:17px;line-height:1.4">Stage à la DSI d'APICIL<br><span style="color:#A3ABB5">1er juin – 28 août 2026</span></div></div>
+<div style="flex:1 1 240px;padding:28px 24px;border-left:1px solid #2B3037"><div style="font-size:13px;color:#A3ABB5;margin-bottom:8px">Spécialité</div><div style="font-size:17px;line-height:1.4">Développement IA<br><span style="color:#A3ABB5">agents, modèles, applications</span></div></div>
+<div style="flex:1 1 240px;padding:28px 0 28px 24px;border-left:1px solid #2B3037"><div style="font-size:13px;color:#A3ABB5;margin-bottom:8px">Outils</div><div style="font-size:17px;line-height:1.4">React · TypeScript · Node.js<br><span style="color:#A3ABB5">Python · MCP</span></div></div>
+</div>
+</section>
+
+<!-- RÉALISATIONS -->
+<section style="max-width:1280px;margin:128px auto 0;padding:0 64px">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin-bottom:48px">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:52px;line-height:1">Réalisations choisies</h2>
+<a class="lnk" href="Projets.dc.html" style="font-size:16px;color:#A3ABB5">Tous les projets →</a>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch">
+<a class="card" href="Projet-apicil.dc.html" style="flex:1 1 640px;min-width:0;display:flex;flex-direction:column;background:#1A1E23;border:1px solid #2B3037;border-radius:12px;overflow:hidden">
+<div style="position:relative">
+<svg viewBox="0 0 640 400" width="100%" style="display:block" role="img" aria-label="Schéma : le portail Gaïa relié à quatre assistants">
+<rect width="640" height="400" fill="#171B20"/>
+<rect x="40" y="48" width="200" height="304" rx="8" fill="#1E2328" stroke="#2B3037"/>
+<text x="64" y="86" fill="#ECEEF0" font-family="Inter,sans-serif" font-size="15" font-weight="600">Portail Gaïa</text>
+<rect x="64" y="108" width="152" height="8" rx="4" fill="#2B3037"/><rect x="64" y="130" width="120" height="8" rx="4" fill="#2B3037"/><rect x="64" y="152" width="136" height="8" rx="4" fill="#2B3037"/><rect x="64" y="174" width="96" height="8" rx="4" fill="#2B3037"/>
+<g fill="none" stroke="#6DB4C8" stroke-width="1.5"><path d="M240 200 H310 V80 H380"/><path d="M240 200 H310 V160 H380"/><path d="M240 200 H310 V240 H380"/><path d="M240 200 H310 V320 H380"/></g>
+<circle cx="310" cy="200" r="4" fill="#6DB4C8"/>
+<g font-family="Inter,sans-serif" font-size="14" fill="#A3ABB5"><rect x="380" y="56" width="220" height="48" rx="8" fill="#1E2328" stroke="#2B3037"/><text x="400" y="85">Comptes rendus de tests</text><rect x="380" y="136" width="220" height="48" rx="8" fill="#1E2328" stroke="#2B3037"/><text x="400" y="165">Renommage des conversations</text><rect x="380" y="216" width="220" height="48" rx="8" fill="#1E2328" stroke="#2B3037"/><text x="400" y="245">Agent Excel · MCP</text><rect x="380" y="296" width="220" height="48" rx="8" fill="#1E2328" stroke="#2B3037"/><text x="400" y="325">Mails et courriers</text></g>
+</svg>
+<span style="position:absolute;top:14px;left:14px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#A3ABB5;background:rgba(20,23,27,.75);border:1px solid #2B3037;border-radius:6px;padding:5px 8px">Visuel provisoire</span>
+</div>
+<div style="padding:32px 36px 36px;display:flex;flex-direction:column;gap:14px">
+<div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#6DB4C8">01 · Stage — DSI, APICIL</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:36px;line-height:1.05">Assistants agentiques du portail Gaïa</div>
+<p style="margin:0;font-size:17px;line-height:1.55;color:#A3ABB5">Quatre assistants intégrés au portail interne : comptes rendus de tests, renommage de conversations, agent Excel via MCP, rédaction de mails et courriers.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px"><span style="font-size:13px;padding:6px 10px;border:1px solid #3A414A;border-radius:6px;color:#A3ABB5">Agents IA</span><span style="font-size:13px;padding:6px 10px;border:1px solid #3A414A;border-radius:6px;color:#A3ABB5">MCP</span><span style="font-size:13px;padding:6px 10px;border:1px solid #3A414A;border-radius:6px;color:#A3ABB5">LLM</span></div>
+</div>
+</a>
+
+<div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<a class="card" href="#" style="flex:1;display:flex;flex-direction:column;background:#1A1E23;border:1px solid #2B3037;border-radius:12px;overflow:hidden">
+<div style="position:relative">
+<svg viewBox="0 0 640 260" width="100%" style="display:block" role="img" aria-label="Schéma : générateurs, câbles et stockage d'un réseau électrique">
+<rect width="640" height="260" fill="#171B20"/>
+<g fill="none" stroke="#6DB4C8" stroke-width="2"><path d="M120 70 H260 V130 H330"/><path d="M120 190 H260 V130"/><path d="M394 130 H470 V70 H520"/><path d="M470 130 V190 H520"/></g>
+<g fill="#1E2328" stroke="#3A414A"><rect x="64" y="42" width="56" height="56" rx="6"/><rect x="64" y="162" width="56" height="56" rx="6"/><rect x="330" y="98" width="64" height="64" rx="6" stroke="#6DB4C8"/><rect x="520" y="42" width="56" height="56" rx="6"/><rect x="520" y="162" width="56" height="56" rx="6"/></g>
+<g font-family="Inter,sans-serif" font-size="12" fill="#A3ABB5"><text x="64" y="116">Production</text><text x="64" y="236">Production</text><text x="332" y="180">Stockage</text><text x="520" y="116">Machine</text><text x="520" y="236">Machine</text></g>
+</svg>
+<span style="position:absolute;top:14px;left:14px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#A3ABB5;background:rgba(20,23,27,.75);border:1px solid #2B3037;border-radius:6px;padding:5px 8px">Visuel provisoire</span>
+</div>
+<div style="padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px">
+<div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#6DB4C8">02 · Projet personnel</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:32px;line-height:1.05">Electra</div>
+<p style="margin:0;font-size:16px;line-height:1.5;color:#A3ABB5">Mod Minecraft technologique : production, transport et stockage d'énergie.</p>
+<div style="font-size:13px;color:#A3ABB5">Java · NeoForge 1.21.1</div>
+</div>
+</a>
+<a class="card" href="#" style="flex:1;display:flex;flex-direction:column;background:#1A1E23;border:1px solid #2B3037;border-radius:12px;overflow:hidden">
+<div style="position:relative">
+<svg viewBox="0 0 640 260" width="100%" style="display:block" role="img" aria-label="Illustration : nuage d'orage au-dessus d'un horizon">
+<rect width="640" height="260" fill="#171B20"/>
+<g fill="none" stroke="#2B3037"><path d="M80 200 A240 240 0 0 1 560 200"/><path d="M130 200 A190 190 0 0 1 510 200"/><path d="M180 200 A140 140 0 0 1 460 200"/></g>
+<path d="M130 80 C170 44 270 36 330 56 C400 34 500 54 520 92 C430 104 230 104 130 80 Z" fill="#1E2328" stroke="#3A414A"/>
+<path d="M330 100 L312 146 L336 146 L308 200" fill="none" stroke="#6DB4C8" stroke-width="2"/>
+<path d="M0 200 H640" stroke="#3A414A"/>
+</svg>
+<span style="position:absolute;top:14px;left:14px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#A3ABB5;background:rgba(20,23,27,.75);border:1px solid #2B3037;border-radius:6px;padding:5px 8px">Visuel provisoire</span>
+</div>
+<div style="padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px">
+<div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#6DB4C8">03 · Projet personnel</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:32px;line-height:1.05">Storm Chasing</div>
+<p style="margin:0;font-size:16px;line-height:1.5;color:#A3ABB5">Concept de simulation de chasse aux orages, autour d'un moteur de jeu indépendant.</p>
+<div style="font-size:13px;color:#A3ABB5">C++ · moteur de jeu</div>
+</div>
+</a>
+</div>
+</div>
+</section>
+
+<!-- SPÉCIALISATIONS -->
+<section style="max-width:1280px;margin:128px auto 0;padding:0 64px">
+<h2 style="margin:0 0 40px;font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:52px;line-height:1">Ce sur quoi je travaille</h2>
+<div style="border-top:1px solid #2B3037">
+<div class="row" style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:32px 8px;border-bottom:1px solid #2B3037;align-items:baseline"><span style="flex:0 0 48px;font-size:14px;color:#6DB4C8">01</span><span style="flex:1 1 320px;font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:32px;line-height:1.1">Agents IA et MCP</span><span style="flex:1 1 380px;font-size:17px;line-height:1.55;color:#A3ABB5">Concevoir des agents capables d'agir sur des outils existants, comme l'agent Excel développé chez APICIL.</span></div>
+<div class="row" style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:32px 8px;border-bottom:1px solid #2B3037;align-items:baseline"><span style="flex:0 0 48px;font-size:14px;color:#6DB4C8">02</span><span style="flex:1 1 320px;font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:32px;line-height:1.1">Intégration de modèles</span><span style="flex:1 1 380px;font-size:17px;line-height:1.55;color:#A3ABB5">Intégrer des modèles IA dans des applications concrètes, avec un cadre de conformité quand le contexte l'exige.</span></div>
+<div class="row" style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:32px 8px;border-bottom:1px solid #2B3037;align-items:baseline"><span style="flex:0 0 48px;font-size:14px;color:#6DB4C8">03</span><span style="flex:1 1 320px;font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:32px;line-height:1.1">Applications web</span><span style="flex:1 1 380px;font-size:17px;line-height:1.55;color:#A3ABB5">React et TypeScript côté interface, Node.js côté serveur.</span></div>
+<div class="row" style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:32px 8px;border-bottom:1px solid #2B3037;align-items:baseline"><span style="flex:0 0 48px;font-size:14px;color:#6DB4C8">04</span><span style="flex:1 1 320px;font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:32px;line-height:1.1">Interfaces et usages</span><span style="flex:1 1 380px;font-size:17px;line-height:1.55;color:#A3ABB5">Penser l'expérience autour du modèle : l'interface décide de ce que l'IA apporte vraiment.</span></div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section style="max-width:1280px;margin:128px auto 0;padding:0 64px 72px">
+<div style="display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-end;padding:56px 0 0;border-top:1px solid #2B3037">
+<h2 style="margin:0;flex:1 1 560px;font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:52px;line-height:1.02">Un projet, une idée, une collaboration ?</h2>
+<a class="btn btn1" href="Contact.dc.html" style="padding:18px 30px;border-radius:10px;background:#6DB4C8;color:#0F1418;font-weight:600;font-size:17px;border:1px solid #6DB4C8">Me contacter</a>
+</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:96px;font-size:14px;color:#A3ABB5"><span>© 2026 Guillaume Bousignac</span><span>Lyon · Epitech</span></div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  componentDidMount() { this.bindScroll(); }
+  componentWillUnmount() { this.unbindScroll(); }
+  bindScroll() {
+    this.onScroll = (e) => {
+      const t = (e && e.target && e.target.scrollHeight) ? e.target : (document.scrollingElement || document.documentElement);
+      const max = t.scrollHeight - t.clientHeight;
+      this.setState({ pct: max > 0 ? Math.min(100, Math.max(0, t.scrollTop / max * 100)) : 0 });
+    };
+    window.addEventListener('scroll', this.onScroll, true);
+  }
+  unbindScroll() { window.removeEventListener('scroll', this.onScroll, true); }
+  renderVals() { return { barStyle: 'height:3px;background:#6DB4C8;width:' + ((this.state && this.state.pct) || 0) + '%', }; }
+}
+</script>
+</body>
+</html>

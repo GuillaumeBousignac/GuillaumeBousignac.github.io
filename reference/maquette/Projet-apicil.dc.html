@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Projet APICIL — détail</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+body{margin:0;background:#14171B}
+a{text-decoration:none;color:inherit}
+.nl{transition:color .2s,background .2s}.nl:hover{color:#ECEEF0;background:rgba(255,255,255,.08)}
+.lnk{transition:color .2s}.lnk:hover{color:#6DB4C8}
+.btn{transition:background .2s,border-color .2s}.btn:hover{border-color:#6DB4C8}.btn1:hover{background:#8CC6D7}
+.row{transition:background .25s}.row:hover{background:#181C21}
+.up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.up{animation:none}}
+</style>
+</helmet>
+<div style="background:#14171B;color:#ECEEF0;font-family:'Inter',system-ui,sans-serif;overflow:clip;position:relative">
+<div style="position:sticky;top:0;z-index:30;height:3px;margin-bottom:-3px"><div style="{{barStyle}}"></div></div>
+<div style="position:absolute;top:300px;right:-200px;width:900px;height:900px;background:radial-gradient(closest-side,rgba(77,148,168,.16),rgba(77,148,168,0));pointer-events:none"></div>
+
+<div style="position:sticky;top:20px;z-index:10;display:flex;justify-content:center;padding:20px 24px 0">
+<nav aria-label="Navigation principale" style="display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%;box-sizing:border-box;padding:8px 8px 8px 28px;border-radius:999px;background:rgba(36,41,48,.55);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 10px 30px rgba(0,0,0,.35)">
+<a href="Main.dc.html" style="font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:24px;line-height:1;white-space:nowrap">G. Bousignac</a>
+<div style="display:flex;gap:4px;flex-wrap:wrap;font-size:15px;color:#A3ABB5">
+<a class="nl" href="Main.dc.html" style="padding:10px 16px;border-radius:999px">Accueil</a>
+<a class="nl" href="Projets.dc.html" style="padding:10px 16px;border-radius:999px;color:#ECEEF0;background:rgba(255,255,255,.10)">Projets</a>
+<a class="nl" href="Apropos.dc.html" style="padding:10px 16px;border-radius:999px">À propos</a>
+<a class="nl" href="Contact.dc.html" style="padding:10px 16px;border-radius:999px">Contact</a>
+</div>
+<a class="btn btn1" href="#" style="padding:10px 18px;border-radius:999px;background:#6DB4C8;color:#0F1418;font-weight:600;font-size:15px;white-space:nowrap">Télécharger le CV</a>
+</nav>
+</div>
+
+<header class="up" style="max-width:1280px;margin:0 auto;padding:72px 64px 0">
+<a class="lnk" href="Projets.dc.html" style="font-size:15px;color:#A3ABB5">← Tous les projets</a>
+<div style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#6DB4C8;margin:40px 0 24px">Stage · DSI APICIL · 1er juin – 28 août 2026</div>
+<h1 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:79px;line-height:.98;max-width:1040px">Assistants agentiques du portail Gaïa</h1>
+<p style="margin:28px 0 0;max-width:680px;font-size:21px;line-height:1.55;color:#A3ABB5">Conception, développement et recette d'assistants IA intégrés au portail interne d'APICIL, pendant trois mois à la direction des systèmes d'information.</p>
+</header>
+
+<section style="max-width:1280px;margin:72px auto 0;padding:0 64px">
+<div style="position:relative;border:1px solid #2B3037;border-radius:12px;overflow:hidden">
+<svg viewBox="0 0 1152 460" width="100%" style="display:block" role="img" aria-label="Schéma : le portail Gaïa relié à quatre assistants">
+<rect width="1152" height="460" fill="#171B20"/>
+<rect x="96" y="64" width="280" height="332" rx="8" fill="#1E2328" stroke="#2B3037"/>
+<text x="124" y="108" fill="#ECEEF0" font-family="Inter,sans-serif" font-size="17" font-weight="600">Portail interne Gaïa</text>
+<rect x="124" y="136" width="224" height="9" rx="4" fill="#2B3037"/><rect x="124" y="162" width="176" height="9" rx="4" fill="#2B3037"/><rect x="124" y="188" width="200" height="9" rx="4" fill="#2B3037"/><rect x="124" y="214" width="140" height="9" rx="4" fill="#2B3037"/>
+<g fill="none" stroke="#6DB4C8" stroke-width="1.5"><path d="M376 230 H500 V92 H620"/><path d="M376 230 H500 V176 H620"/><path d="M376 230 H500 V284 H620"/><path d="M376 230 H500 V368 H620"/></g>
+<circle cx="500" cy="230" r="4" fill="#6DB4C8"/>
+<g font-family="Inter,sans-serif" font-size="16" fill="#A3ABB5"><rect x="620" y="64" width="400" height="56" rx="8" fill="#1E2328" stroke="#2B3037"/><text x="644" y="98">Assistant de comptes rendus de tests</text><rect x="620" y="148" width="400" height="56" rx="8" fill="#1E2328" stroke="#2B3037"/><text x="644" y="182">Renommage des conversations avec les agents</text><rect x="620" y="256" width="400" height="56" rx="8" fill="#1E2328" stroke="#2B3037"/><text x="644" y="290">Agent Excel · opérations via MCP</text><rect x="620" y="340" width="400" height="56" rx="8" fill="#1E2328" stroke="#2B3037"/><text x="644" y="374">Rédaction et reformulation de mails et courriers</text></g>
+</svg>
+<span style="position:absolute;top:16px;left:16px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#A3ABB5;background:rgba(20,23,27,.75);border:1px solid #2B3037;border-radius:6px;padding:5px 8px">Visuel provisoire</span>
+</div>
+<div style="margin-top:12px;font-size:13px;color:#A3ABB5">Schéma de principe. Les captures de l'interface seront ajoutées avec l'accord d'APICIL.</div>
+</section>
+
+<section style="max-width:1280px;margin:96px auto 0;padding:0 64px">
+<div style="display:flex;flex-wrap:wrap;gap:56px 80px;align-items:flex-start">
+<div style="flex:7 1 560px;min-width:0">
+<div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#6DB4C8;margin-bottom:16px">Contexte et objectif</div>
+<p style="margin:0;font-size:20px;line-height:1.65;color:#ECEEF0">La DSI d'APICIL développe un portail interne, Gaïa, qui accueille des assistants et des agents IA. Mon rôle : concevoir, développer et recetter plusieurs de ces assistants, pour appliquer l'IA à des tâches concrètes.</p>
+
+<div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#6DB4C8;margin:72px 0 24px">Réalisations</div>
+<div style="border-top:1px solid #2B3037">
+<div class="row" style="display:flex;gap:24px;padding:28px 8px;border-bottom:1px solid #2B3037"><span style="flex:0 0 40px;font-size:14px;color:#6DB4C8;padding-top:10px">01</span><div style="min-width:0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:28px;line-height:1.1">Comptes rendus de tests</div><p style="margin:10px 0 0;font-size:17px;line-height:1.6;color:#A3ABB5">Un assistant qui aide à rédiger les comptes rendus de tests.</p></div></div>
+<div class="row" style="display:flex;gap:24px;padding:28px 8px;border-bottom:1px solid #2B3037"><span style="flex:0 0 40px;font-size:14px;color:#6DB4C8;padding-top:10px">02</span><div style="min-width:0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:28px;line-height:1.1">Renommage des conversations</div><p style="margin:10px 0 0;font-size:17px;line-height:1.6;color:#A3ABB5">Renommage automatique des conversations avec les agents IA.</p></div></div>
+<div class="row" style="display:flex;gap:24px;padding:28px 8px;border-bottom:1px solid #2B3037"><span style="flex:0 0 40px;font-size:14px;color:#6DB4C8;padding-top:10px">03</span><div style="min-width:0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:28px;line-height:1.1">Agent Excel</div><p style="margin:10px 0 0;font-size:17px;line-height:1.6;color:#A3ABB5">Un agent qui utilise MCP pour effectuer des opérations sur des fichiers Excel, notamment la création de feuilles de calcul complexes à visée métier.</p></div></div>
+<div class="row" style="display:flex;gap:24px;padding:28px 8px;border-bottom:1px solid #2B3037"><span style="flex:0 0 40px;font-size:14px;color:#6DB4C8;padding-top:10px">04</span><div style="min-width:0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:28px;line-height:1.1">Mails et courriers</div><p style="margin:10px 0 0;font-size:17px;line-height:1.6;color:#A3ABB5">Rédaction et reformulation de courriers et d'e-mails clients, dans un cadre de conformité légale (CNIL, RGPD, Code des Assurances) et métier.</p></div></div>
+</div>
+
+<div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#6DB4C8;margin:72px 0 16px">Recherches</div>
+<p style="margin:0;font-size:18px;line-height:1.65;color:#A3ABB5">En parallèle, des recherches sur les technologies d'OCR et de génération d'images pour la plateforme IA du Groupe APICIL.</p>
+</div>
+
+<aside style="flex:3 1 300px;min-width:0;align-self:flex-start;position:sticky;top:112px;padding:28px;border-radius:14px;background:rgba(36,41,48,.5);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 14px 40px rgba(0,0,0,.35);display:flex;flex-direction:column;gap:22px">
+<div><div style="font-size:13px;color:#A3ABB5;margin-bottom:6px">Rôle</div><div style="font-size:17px">Stagiaire développeur IA</div></div>
+<div><div style="font-size:13px;color:#A3ABB5;margin-bottom:6px">Structure</div><div style="font-size:17px">DSI, APICIL — Lyon</div></div>
+<div><div style="font-size:13px;color:#A3ABB5;margin-bottom:6px">Période</div><div style="font-size:17px">1er juin – 28 août 2026</div></div>
+<div><div style="font-size:13px;color:#A3ABB5;margin-bottom:6px">Intégration</div><div style="font-size:17px">Portail interne Gaïa</div></div>
+<div><div style="font-size:13px;color:#A3ABB5;margin-bottom:10px">Technologies</div><div style="display:flex;flex-wrap:wrap;gap:8px"><span style="font-size:13px;padding:6px 10px;border:1px solid rgba(255,255,255,.2);border-radius:6px">Agents IA</span><span style="font-size:13px;padding:6px 10px;border:1px solid rgba(255,255,255,.2);border-radius:6px">MCP</span><span style="font-size:13px;padding:6px 10px;border:1px solid rgba(255,255,255,.2);border-radius:6px">LLM</span><span style="font-size:13px;padding:6px 10px;border:1px solid rgba(255,255,255,.2);border-radius:6px">Excel</span></div></div>
+</aside>
+</div>
+</section>
+
+<section style="max-width:1280px;margin:128px auto 0;padding:0 64px">
+<div style="border-top:1px solid #2B3037;padding-top:56px;max-width:960px">
+<div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#6DB4C8;margin-bottom:20px">Ce que j'en retiens</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.02em;font-size:43px;line-height:1.1">Cette expérience a confirmé mon intérêt pour les solutions qui intègrent l'IA dans des applications concrètes.</div>
+</div>
+</section>
+
+<section style="max-width:1280px;margin:128px auto 0;padding:0 64px 72px">
+<div style="display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;padding-top:40px;border-top:1px solid #2B3037">
+<a class="lnk" href="Projets.dc.html" style="font-size:17px;color:#A3ABB5">← Retour aux projets</a>
+<a class="btn btn1" href="Contact.dc.html" style="padding:16px 26px;border-radius:10px;background:#6DB4C8;color:#0F1418;font-weight:600;font-size:16px;border:1px solid #6DB4C8">Me contacter</a>
+</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:72px;font-size:14px;color:#A3ABB5"><span>© 2026 Guillaume Bousignac</span><span>Lyon · Epitech</span></div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3100}}'>
+class Component extends DCLogic {
+  componentDidMount() { this.bindScroll(); }
+  componentWillUnmount() { this.unbindScroll(); }
+  bindScroll() {
+    this.onScroll = (e) => {
+      const t = (e && e.target && e.target.scrollHeight) ? e.target : (document.scrollingElement || document.documentElement);
+      const max = t.scrollHeight - t.clientHeight;
+      this.setState({ pct: max > 0 ? Math.min(100, Math.max(0, t.scrollTop / max * 100)) : 0 });
+    };
+    window.addEventListener('scroll', this.onScroll, true);
+  }
+  unbindScroll() { window.removeEventListener('scroll', this.onScroll, true); }
+  renderVals() { return { barStyle: 'height:3px;background:#6DB4C8;width:' + ((this.state && this.state.pct) || 0) + '%', }; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 56px;
+}
+
+.ghost {
+  min-height: 44px;
+  padding: 12px 20px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: none;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, opacity 0.2s;
+}
+
+.ghost:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.ghost:focus-visible {
+  border-radius: var(--radius-pill);
+  outline-offset: 4px;
+}
+
+.ghost:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.replay {
+  border-color: transparent;
+  padding-inline: 8px;
+  color: var(--text-2);
+}
+
+.replay:hover:not(:disabled) {
+  border-color: transparent;
+  color: var(--text);
+}
+
+/* ——— Rail ——— */
+.track {
+  position: relative;
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Du centre du premier point au centre du dernier : 75 % + 12 px (4 colonnes, écart 16 px). */
+.rail {
+  position: absolute;
+  top: 13px;
+  left: 14px;
+  width: calc(75% + 12px);
+  height: 2px;
+  background: var(--border);
+}
+
+.fill {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.9s var(--ease);
+}
+
+.step {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.dot {
+  position: relative;
+  z-index: 1;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--border-strong);
+  background: var(--bg);
+  cursor: pointer;
+  transition: background-color 0.45s, border-color 0.45s, box-shadow 0.45s;
+}
+
+/* Cible tactile de 44 px autour du point de 28 px. */
+.dot::after {
+  content: '';
+  position: absolute;
+  inset: -10px;
+  border-radius: 50%;
+}
+
+.dot:focus-visible {
+  border-radius: 50%;
+  outline-offset: 4px;
+}
+
+.past .dot {
+  border-color: var(--accent);
+}
+
+.current .dot {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 7px rgba(109, 180, 200, 0.2);
+}
+
+.stepText {
+  cursor: pointer;
+}
+
+.period {
+  display: block;
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--text-2);
+  transition: color 0.45s;
+}
+
+.short {
+  display: block;
+  margin-top: 6px;
+  font-size: 24px;
+  line-height: 1.15;
+  color: var(--text-2);
+  transition: color 0.45s;
+}
+
+.past .period,
+.current .period {
+  color: var(--accent);
+}
+
+.past .short,
+.current .short {
+  color: var(--text);
+}
+
+/* ——— Panneau ——— */
+.panelWrap {
+  margin-top: 48px;
+  min-height: 230px;
+}
+
+.panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 64px;
+  align-items: flex-start;
+  padding: 40px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background: var(--surface-1);
+  animation: rise 0.6s var(--ease) both;
+}
+
+.panelHead {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.panelBody {
+  flex: 1 1 360px;
+  min-width: 0;
+}
+
+.panelPeriod {
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: var(--accent);
+}
+
+.panelTitle {
+  font-size: clamp(28px, 2.8vw, 40px);
+  line-height: 1.08;
+}
+
+.panelText {
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--text-2);
+}
+
+.panelLink {
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* ——— Écran étroit : liste verticale, rail masqué ——— */
+@media (max-width: 820px) {
+  .head {
+    margin-bottom: 32px;
+  }
+  .track {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .rail {
+    display: none;
+  }
+  .step {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .dot {
+    flex: none;
+  }
+  .period {
+    margin-top: 0;
+    font-size: 13px;
+  }
+  .short {
+    margin-top: 2px;
+    font-size: 21px;
+  }
+  .panelWrap {
+    margin-top: 32px;
+    min-height: 0;
+  }
+  .panel {
+    padding: 24px;
+    gap: 16px;
+  }
+  .panelHead,
+  .panelBody {
+    flex: 1 1 100%;
+  }
+  .panelText {
+    font-size: 16px;
+  }
+  .controls > * {
+    flex: 1;
+  }
+}

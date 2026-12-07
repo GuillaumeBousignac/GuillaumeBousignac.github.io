@@ -1,0 +1,163 @@
+.header {
+  padding-top: 88px;
+}
+
+.header > :first-child {
+  margin-bottom: 24px;
+}
+
+.intro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 56px 80px;
+  align-items: flex-start;
+  margin-top: 72px;
+}
+
+.portrait {
+  flex: 0 1 380px;
+  min-width: 280px;
+}
+
+.text {
+  flex: 1 1 480px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.first {
+  font-size: 24px;
+  line-height: 1.55;
+}
+
+.paragraph {
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--text-2);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.sectionTitle {
+  margin-bottom: 40px;
+}
+
+.approach {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 48px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.approachItem {
+  flex: 1 1 300px;
+  min-width: 0;
+  border-top: 1px solid var(--accent);
+  padding-top: 24px;
+}
+
+.approachTitle {
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+.approachText {
+  margin-top: 14px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text-2);
+}
+
+.tech {
+  margin: 0;
+}
+
+.techRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 48px;
+  padding: 24px 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.techLabel {
+  flex: 0 0 220px;
+  font-size: 15px;
+  color: var(--text-2);
+}
+
+.techItems {
+  flex: 1 1 360px;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+@media (max-width: 820px) {
+  .header {
+    padding-top: 48px;
+  }
+  .header > :first-child {
+    margin-bottom: 20px;
+  }
+  .intro {
+    margin-top: 40px;
+    gap: 32px;
+  }
+  .portrait,
+  .text {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+  .text {
+    gap: 18px;
+  }
+  .first {
+    font-size: 20px;
+  }
+  .paragraph {
+    font-size: 16px;
+  }
+  .actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .actions > * {
+    min-height: 52px;
+    padding-block: 0;
+  }
+  .sectionTitle {
+    margin-bottom: 24px;
+  }
+  .approach {
+    gap: 28px;
+  }
+  .approachTitle {
+    font-size: 24px;
+  }
+  .approachText {
+    font-size: 16px;
+  }
+  .techRow {
+    flex-direction: column;
+    gap: 4px;
+    padding: 18px 0;
+  }
+  .techLabel {
+    flex: none;
+    font-size: 13px;
+  }
+  .techItems {
+    flex: none;
+    font-size: 16px;
+  }
+}
