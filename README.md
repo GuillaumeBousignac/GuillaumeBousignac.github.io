@@ -24,12 +24,11 @@ Ce paquet contient tout ce qu'il faut pour confier la réalisation du site à Cl
 
 ## Points ouverts (à fournir avant ou pendant la réalisation)
 
-- **CV en PDF** : les boutons « Télécharger le CV » pointent vers un fichier à fournir (`public/cv-guillaume-bousignac.pdf`).
 - **Captures réelles des projets** : les visuels de la maquette sont des schémas provisoires. Pour APICIL, des captures du portail Gaïa ne peuvent être publiées qu'avec l'accord de l'entreprise.
 - **Fiches Electra et Storm Chasing** : seuls les faits du brief sont connus. Il faudra du contenu supplémentaire (captures, dépôt GitHub, avancement) pour les enrichir.
 - **Arzmania** : présent dans le CV, absent du brief. À garder ou retirer.
 - **Section « Ma manière de travailler »** (À propos) : rédigée à partir du seul CV. À relire et corriger.
-- **Téléphone** : volontairement absent du site. Seuls l'e-mail, LinkedIn et GitHub sont publiés.
+- **Téléphone** : absent des pages du site (seuls l'e-mail, LinkedIn et GitHub y figurent), mais présent dans le CV publié (`public/cv-guillaume-bousignac.pdf`, copie de `assets/CV___Guillaume_Bousignac.pdf`), choix validé par Guillaume.
 - **Nom de domaine et hébergement** : non décidés. Le site est statique et peut être servi par n'importe quel hébergeur statique.
 - **Photo** : la maquette la montre en noir et blanc atténué ; un portrait mieux adapté à un fond sombre peut être préférable.
 
