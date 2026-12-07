@@ -185,16 +185,16 @@
   },
   "footer": { "left": "© 2026 Guillaume Bousignac", "right": "Lyon · Epitech" },
   "seo": {
-    "siteTitle": "Guillaume Bousignac — Développeur IA",
+    "siteTitle": "Guillaume Bousignac - Développeur IA",
     "description": "Portfolio de Guillaume Bousignac, étudiant en Bachelor Intelligence Artificielle à Epitech Lyon : LLM et agents IA, machine learning, données et développement logiciel.",
     "pages": {
-      "/": "Guillaume Bousignac — Développeur IA",
-      "/projets": "Projets — Guillaume Bousignac",
-      "/projets/apicil": "Assistants agentiques du portail Gaïa — Guillaume Bousignac",
-      "/a-propos": "À propos — Guillaume Bousignac",
-      "/contact": "Contact — Guillaume Bousignac"
+      "/": "Guillaume Bousignac - Développeur IA",
+      "/projets": "Projets - Guillaume Bousignac",
+      "/projets/apicil": "Assistants agentiques du portail Gaïa - Guillaume Bousignac",
+      "/a-propos": "À propos - Guillaume Bousignac",
+      "/contact": "Contact - Guillaume Bousignac"
     },
-    "titleSuffix": " — Guillaume Bousignac",
+    "titleSuffix": " - Guillaume Bousignac",
     "siteUrl": "https://guillaumebousignac.github.io",
     "_siteUrlNote": "Domaine non décidé : adresse GitHub Pages du dépôt par défaut. À remplacer quand l'hébergement sera choisi."
   },
@@ -227,7 +227,7 @@
       "nextAria": "Étape suivante"
     },
     "notFound": {
-      "seoTitle": "Page introuvable — Guillaume Bousignac",
+      "seoTitle": "Page introuvable - Guillaume Bousignac",
       "overline": "Erreur 404",
       "title": "Page introuvable.",
       "text": "Cette page n'existe pas ou a été déplacée.",

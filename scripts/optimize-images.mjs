@@ -1,7 +1,7 @@
 // Optimise le portrait : WebP en plusieurs largeurs (EXIF supprimés) + image Open Graph.
 // Nécessite ImageMagick (`magick`). Usage : npm run images
 import { execFileSync } from 'node:child_process';
-import { mkdirSync } from 'node:fs';
+import { mkdirSync, rmSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const root = resolve(import.meta.dirname, '..');
@@ -22,3 +22,15 @@ execFileSync('magick', [
   '-quality', '80', '-interlace', 'Plane', og,
 ]);
 console.log('écrit', og);
+
+// Favicons de repli depuis public/favicon.svg : .ico (16/32/48) et icône Apple 180 px (PNG).
+const svg = resolve(root, 'public/favicon.svg');
+const tmp = [16, 32, 48].map((size) => {
+  const out = resolve(root, `public/.favicon-${size}.png`);
+  execFileSync('rsvg-convert', ['-w', String(size), '-h', String(size), '-o', out, svg]);
+  return out;
+});
+execFileSync('magick', [...tmp, resolve(root, 'public/favicon.ico')]);
+for (const file of tmp) rmSync(file);
+execFileSync('rsvg-convert', ['-w', '180', '-h', '180', '-o', resolve(root, 'public/apple-touch-icon.png'), svg]);
+console.log('écrit public/favicon.ico, public/apple-touch-icon.png');
