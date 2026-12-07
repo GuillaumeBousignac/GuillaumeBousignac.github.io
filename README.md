@@ -25,7 +25,8 @@ Ce paquet contient tout ce qu'il faut pour confier la réalisation du site à Cl
 ## Points ouverts (à fournir avant ou pendant la réalisation)
 
 - **Captures réelles des projets** : les visuels de la maquette sont des schémas provisoires. Pour APICIL, des captures du portail Gaïa ne peuvent être publiées qu'avec l'accord de l'entreprise.
-- **Fiches Electra et Storm Chasing** : seuls les faits du brief sont connus. Il faudra du contenu supplémentaire (captures, dépôt GitHub, avancement) pour les enrichir.
+- **Fiche Electra** : remplie d'après le dépôt GitHub et la page CurseForge (7 décembre 2026). Capture en jeu fournie (`assets/electra.png`, déclinée en WebP par `npm run images`). Manque : « Ce que j'en retiens ». Incohérence de licence côté mod : `LICENSE` et CurseForge indiquent LGPL 2.1, `gradle.properties` indique « All Rights Reserved » ; le site affiche LGPL 2.1.
+- **Fiche Storm Chasing** : seuls les faits du brief sont connus. Il faudra du contenu supplémentaire (captures, dépôt, avancement) pour l'enrichir.
 - **Arzmania** : présent dans le CV, absent du brief. À garder ou retirer.
 - **Section « Ma manière de travailler »** (À propos) : rédigée à partir du seul CV. À relire et corriger.
 - **Téléphone** : absent des pages du site (seuls l'e-mail, LinkedIn et GitHub y figurent), mais présent dans le CV publié (`public/cv-guillaume-bousignac.pdf`, copie de `assets/CV___Guillaume_Bousignac.pdf`), choix validé par Guillaume.

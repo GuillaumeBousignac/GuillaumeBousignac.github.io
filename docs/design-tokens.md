@@ -27,6 +27,8 @@ Contrastes : `#A3ABB5` sur `#14171B` ≈ 7,5:1 ; `#6DB4C8` sur `#14171B` ≈ 8:1
 
 - Titres : **Space Grotesk**, graisse 500, `letter-spacing: -0.02em`.
 - Textes et interface : **Inter**, graisses 400, 500, 600.
+- Code : police mono du système (`--font-mono` : ui-monospace, SF Mono, Cascadia Code, Menlo, Consolas…), aucune police téléchargée.
+- Coloration syntaxique (contraste ≥ 4,5:1 sur le verre, vérifié) : commentaires `#8B96A1` italique, chaînes `#A9CF8F`, nombres `#E9B872`, mots-clés et sections `#EE9F84`, types `#ECD49B`, clés et fonctions `#8FC6DC`, ponctuation `#A3ABB5`.
 - Étiquettes de section : Inter 13 px, majuscules, `letter-spacing: .12em à .14em`, couleur accent.
 
 Échelle de référence (bureau, à vérifier dans la maquette) :

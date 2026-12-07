@@ -3,11 +3,12 @@
  * et le présente avec des types stricts. Aucun texte ne doit être écrit en dur ailleurs.
  */
 import raw from '../../docs/content.json';
-import type { Content, FilterId, Project, ProjectKind, VisualId } from './types';
+import type { CodeLanguage, Content, FilterId, Project, ProjectDetail, ProjectKind, VisualId } from './types';
 
 const KINDS: readonly ProjectKind[] = ['stage', 'perso'];
 const VISUALS: readonly VisualId[] = ['apicil', 'electra', 'storm'];
 const FILTERS: readonly FilterId[] = ['tous', 'stage', 'perso'];
+const LANGUAGES: readonly CodeLanguage[] = ['java', 'json', 'toml', 'yaml'];
 
 function fail(message: string): never {
   throw new Error(`docs/content.json : ${message}`);
@@ -32,6 +33,29 @@ function asFilter(value: string): FilterId {
     : fail(`filtre inconnu « ${value} »`);
 }
 
+function asLanguage(value: string, slug: string): CodeLanguage {
+  return (LANGUAGES as readonly string[]).includes(value)
+    ? (value as CodeLanguage)
+    : fail(`langage de code inconnu « ${value} » (${slug})`);
+}
+
+type RawDetail = Omit<ProjectDetail, 'links' | 'codeIntro' | 'code'> & {
+  links?: ProjectDetail['links'];
+  codeIntro?: string;
+  code?: { title: string; label: string; language: string; code: string; caption: string }[];
+};
+
+/** Les rubriques facultatives (liens, blocs de code) prennent une valeur vide par défaut. */
+function asDetail(d: RawDetail | null, slug: string): ProjectDetail | null {
+  if (d === null) return null;
+  return {
+    ...d,
+    links: d.links ?? [],
+    codeIntro: d.codeIntro ?? '',
+    code: (d.code ?? []).map((c) => ({ ...c, language: asLanguage(c.language, slug) })),
+  };
+}
+
 const projects: Project[] = raw.projects
   .map((p) => ({
     slug: p.slug,
@@ -45,7 +69,7 @@ const projects: Project[] = raw.projects
     tags: p.tags,
     visual: asVisual(p.visual, p.slug),
     hasDetail: p.hasDetail,
-    detail: p.detail,
+    detail: asDetail(p.detail as RawDetail | null, p.slug),
   }))
   .sort((a, b) => a.order - b.order);
 

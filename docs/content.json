@@ -51,7 +51,7 @@
       "slug": "apicil",
       "order": 1,
       "kind": "stage",
-      "label": "01 · Stage — DSI, APICIL",
+      "label": "01 · Stage - DSI, APICIL",
       "title": "Assistants agentiques du portail Gaïa",
       "summary": "Quatre assistants intégrés au portail interne : comptes rendus de tests, renommage de conversations, agent Excel via MCP, rédaction de mails et courriers.",
       "context": "Stage de trois mois à la DSI, du 1er juin au 28 août 2026.",
@@ -73,7 +73,7 @@
         "research": "En parallèle, des recherches sur les technologies d'OCR et de génération d'images pour la plateforme IA du Groupe APICIL.",
         "sheet": [
           { "label": "Rôle", "value": "Stagiaire développeur IA" },
-          { "label": "Structure", "value": "DSI, APICIL — Lyon" },
+          { "label": "Structure", "value": "DSI, APICIL - Lyon" },
           { "label": "Période", "value": "1er juin – 28 août 2026" },
           { "label": "Intégration", "value": "Portail interne Gaïa" }
         ],
@@ -87,13 +87,129 @@
       "kind": "perso",
       "label": "02 · Projet personnel · en cours",
       "title": "Electra",
-      "summary": "Mod Minecraft technologique : un système électrique complet pour produire, transporter et stocker l'énergie dans le jeu.",
-      "context": "Projet personnel, en cours.",
-      "objective": "Câbles qui relient les machines, réseau électrique et mécanismes d'automatisation.",
-      "tags": ["Java", "NeoForge 1.21.1"],
+      "summary": "Mod Minecraft technologique « vanilla+ »",
+      "context": "Projet personnel, publié en bêta sur CurseForge (version 0.3.0).",
+      "objective": "Câbles qui relient les machines, réseau électrique, production d'énergie, machines, fluides et logique, en Java avec NeoForge.",
+      "tags": [
+        "Java",
+        "NeoForge 1.21.1",
+        "Forge Energy"
+      ],
       "visual": "electra",
       "hasDetail": true,
-      "detail": null
+      "_note": "Sources : README, code et configuration du dépôt GitHub Electra, page CurseForge (lus le 7 décembre 2026).",
+      "detail": {
+        "overline": "Projet personnel · Mod Minecraft · bêta 0.3.0",
+        "intro": "Un mod technologique « vanilla+ » pour Minecraft 1.21.1",
+        "visualNote": "Capture en jeu : un réseau de fils de cuivre nus alimenté par un Lightning Collector.",
+        "contextText": "Electra est un projet personnel en Java, construit sur NeoForge et publié en bêta sur CurseForge. Le parti pris : tout reste physique. Les câbles existent dans le monde, les coffres restent des coffres, et le mod fournit les outils plutôt qu'une usine toute faite. Il s'appuie sur l'énergie standard Forge Energy (FE) pour fonctionner avec les autres mods techniques, comme Create, Mekanism ou Thermal, plutôt que de les remplacer.",
+        "deliverables": [
+          {
+            "n": "01",
+            "title": "Réseau électrique",
+            "text": "Les câbles connectés forment un réseau qui partage une seule réserve d'énergie : il puise dans les générateurs et répartit le courant équitablement entre les machines. Un réseau que plus rien n'alimente se décharge, si bien que couper un câble coupe vraiment le courant."
+          },
+          {
+            "n": "02",
+            "title": "Câbles",
+            "text": "Un fil nu en cuivre, qui électrocute ce qui le touche quand il est sous tension, et un fil isolé dans de la laine, sans danger, en seize couleurs : chaque couleur forme son propre réseau."
+          },
+          {
+            "n": "03",
+            "title": "Production d'énergie",
+            "text": "Le Lightning Collector capte la foudre (5 000 FE par éclair) et sert ensuite de batterie. Le Redstone Dynamo, une structure multibloc qui fait tourner un bloc de Red Iron, produit 40 FE par tick en continu."
+          },
+          {
+            "n": "04",
+            "title": "Machines",
+            "text": "Un four électrique qui fond et allie les métaux (Rose Gold, Red Iron), un broyeur, un congélateur, une bétonnière, une station d'oxydation, un teinturier et une écorceuse, tous compatibles avec les entonnoirs."
+          },
+          {
+            "n": "05",
+            "title": "Fluides",
+            "text": "Des tuyaux en fer où le liquide reste visible, une pompe électrique, des réservoirs qui fusionnent en une seule cuve et un arroseur qui accélère les cultures."
+          },
+          {
+            "n": "06",
+            "title": "Logique et affichage",
+            "text": "Des portes logiques qui travaillent sur l'énergie elle-même (ET, OU, OU exclusif, NON, interrupteur, horloge), des lampes qui fusionnent en panneaux, des autocollants de symboles, un convertisseur vers la redstone et un compteur d'énergie."
+          },
+          {
+            "n": "07",
+            "title": "Intégration",
+            "text": "Compatibilité JEI et Jade, recettes et tables de butin modifiables par datapack, configuration serveur complète et guide illustré intégré au jeu."
+          }
+        ],
+        "research": "",
+        "sheet": [
+          {
+            "label": "Type",
+            "value": "Mod Minecraft, projet personnel"
+          },
+          {
+            "label": "Version",
+            "value": "0.3.0, bêta"
+          },
+          {
+            "label": "Plateforme",
+            "value": "Minecraft 1.21.1 · NeoForge"
+          },
+          {
+            "label": "Licence",
+            "value": "LGPL 2.1"
+          }
+        ],
+        "sheetTags": [
+          "Java 21",
+          "NeoForge",
+          "Gradle",
+          "Forge Energy",
+          "JEI",
+          "Jade"
+        ],
+        "takeaway": "",
+        "links": [
+          {
+            "label": "CurseForge",
+            "href": "https://www.curseforge.com/minecraft/mc-mods/electra"
+          },
+          {
+            "label": "Code source (GitHub)",
+            "href": "https://github.com/GuillaumeBousignac/Electra"
+          }
+        ],
+        "codeIntro": "Quelques extraits pour comprendre comment le mod fonctionne, simplifiés pour rester lisibles.",
+        "code": [
+          {
+            "title": "Electra en bref",
+            "label": "fiche",
+            "language": "yaml",
+            "code": "mod: Electra\nversion: 0.3.0            # bêta\nminecraft: 1.21.1\nloader: NeoForge\nlangage: Java 21\nenergie: Forge Energy (FE)\ncompatible: [Create, Mekanism, Thermal, JEI, Jade]\nlicence: LGPL-2.1",
+            "caption": "Les informations clés du projet, présentées comme un fichier de configuration."
+          },
+          {
+            "title": "Le réseau électrique, en simplifié",
+            "label": "EnergyNetwork.java · extrait simplifié",
+            "language": "java",
+            "code": "// Appelé à chaque tick du serveur (20 fois par seconde)\nvoid tick(ServerLevel level) {\n    for (IEnergyStorage neighbor : endpoints) {\n        if (neighbor.canReceive()) receivers.add(neighbor);          // une machine\n        else if (neighbor.canExtract()) {                            // un générateur\n            energy += neighbor.extractEnergy(TRANSFER_RATE, false);\n            fed = true;\n        }\n    }\n\n    // Répartition équitable, avec un point de départ tournant\n    int start = roundRobin++ % receivers.size();\n    for (int i = 0; i < receivers.size() && energy > 0; i++) {\n        IEnergyStorage machine = receivers.get((start + i) % receivers.size());\n        energy -= machine.receiveEnergy(Math.min(TRANSFER_RATE, energy), false);\n    }\n\n    // Plus aucune source : le réseau se vide, couper un câble coupe le courant\n    if (!fed) energy -= capacity / dischargeTicks;\n}",
+            "caption": "À chaque tick, le réseau recense ses voisins, prend l'énergie des générateurs et la répartit entre les machines. Comme il ne passe que par l'interface standard IEnergyStorage, n'importe quelle machine compatible FE se branche, qu'elle vienne d'Electra ou d'un autre mod."
+          },
+          {
+            "title": "Une recette d'alliage",
+            "label": "data/electra/recipe/rose_gold_ingot.json",
+            "language": "json",
+            "code": "{\n  \"type\": \"electra:alloying\",\n  \"input1\": { \"tag\": \"c:ingots/copper\" },\n  \"input2\": { \"tag\": \"c:ingots/gold\" },\n  \"result\": { \"count\": 1, \"id\": \"electra:rose_gold_ingot\" }\n}",
+            "caption": "Les recettes sont de simples données : un lingot de cuivre et un lingot d'or donnent du Rose Gold dans le four avancé. Un datapack peut les modifier sans toucher au code."
+          },
+          {
+            "title": "Réglages du serveur",
+            "label": "electra-server.toml · extrait, commentaires traduits",
+            "language": "toml",
+            "code": "[lightningCollector]\n  # Énergie stockée au maximum (FE)\n  capacity = 1000000\n  # Énergie gagnée à chaque éclair (FE)\n  energyPerStrike = 5000\n\n[advancedFurnace]\n  # Coût d'une cuisson simple (FE)\n  energyPerSmelt = 100\n  # Durée d'une opération (ticks, 20 = 1 seconde)\n  cookTime = 25",
+            "caption": "Capacités, coûts et durées sont réglables par serveur, sans recompiler le mod."
+          }
+        ]
+      }
     },
     {
       "slug": "storm-chasing",
@@ -217,6 +333,9 @@
       "research": "Recherches",
       "technologies": "Technologies",
       "takeaway": "Ce que j'en retiens",
+      "code": "Sous le capot",
+      "links": "Liens",
+      "externalLink": "(nouvel onglet)",
       "sheetLabel": "Fiche du projet"
     },
     "aboutProjectsButton": "Voir les projets",
@@ -250,6 +369,7 @@
       },
       "electra": {
         "aria": "Schéma : générateurs, câbles et stockage d'un réseau électrique",
+        "photoAlt": "Capture en jeu du mod Electra : un Lightning Collector surmonté d'un paratonnerre, relié par des fils de cuivre nus à deux machines du mod, dont l'une porte une lampe redstone allumée.",
         "production": "Production",
         "storage": "Stockage",
         "machine": "Machine"

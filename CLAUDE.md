@@ -20,14 +20,14 @@
 2. `docs/design-tokens.md` et `src/styles/tokens.css` : couleurs, typographies, espacements, recette du verre.
 3. `docs/pages.md` : structure, comportements et interactions de chaque page.
 4. `reference/maquette/*.dc.html` : maquette d'origine. Chaque fichier est une page autonome au format propriétaire d'un outil de conception ; les styles sont dans les attributs `style` et dans `<helmet>`. À lire comme référence visuelle (dimensions, espacements, tailles de texte), pas à exécuter.
-5. `assets/portrait.jpg` : portrait à optimiser (WebP, plusieurs largeurs).
+5. `assets/portrait.jpg` et `assets/electra.png` : images sources à optimiser (WebP, plusieurs largeurs, via `npm run images`).
 
 ## Règles absolues
 
 - **Ne jamais inventer** une compétence, une expérience, une statistique, une date, un témoignage. Tout ce qui n'est pas dans `docs/content.json` est faux par défaut. En cas de doute, poser la question.
 - **Pas d'apparition au défilement** (le propriétaire n'aime pas). Les seules animations d'entrée autorisées sont celles listées dans `docs/pages.md`.
-- Liquid Glass **uniquement** sur : la navigation, la légende du portrait, la fiche du détail projet, le panneau de contact (et la navigation basse mobile). Ailleurs : surfaces opaques.
-- Pas de néon, pas de dégradé violet/bleu, pas de faux terminal, pas de chiffres décoratifs, pas d'emoji.
+- Liquid Glass **uniquement** sur : la navigation, la légende du portrait, la fiche du détail projet, le panneau de contact, les blocs de code façon documentation (et la navigation basse mobile). Ailleurs : surfaces opaques.
+- Pas de néon, pas de dégradé violet/bleu, pas de faux terminal (les blocs de code restent des extraits de documentation : pas d'invite `$`, pas de pastilles de fenêtre), pas de chiffres décoratifs, pas d'emoji.
 - Le site doit rester lisible et professionnel sans `backdrop-filter` (prévoir un repli opaque via `@supports not`).
 - Respecter `prefers-reduced-motion` partout.
 - Accessibilité : HTML sémantique, un seul `h1` par page, contrastes ≥ 4,5:1, `:focus-visible` visible, cibles tactiles ≥ 44 px, `alt` sur les images, schémas décoratifs `aria-hidden`.

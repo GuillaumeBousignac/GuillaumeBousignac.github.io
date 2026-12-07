@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router';
 import { Halo } from '../components/layout/Halo';
+import { CodeBlock } from '../components/ui/CodeBlock';
 import { Tags } from '../components/ui/Tags';
 import { Todo } from '../components/ui/Todo';
 import { ProjectVisual } from '../components/visuals/ProjectVisual';
@@ -90,6 +91,20 @@ function DetailView({ project }: { project: Project }) {
             <Todo note={s.deliverables} />
           )}
 
+          {d && d.code.length > 0 ? (
+            <section aria-labelledby="sous-le-capot">
+              <h2 id="sous-le-capot" className={`overline ${styles.sectionLabel}`}>
+                {s.code}
+              </h2>
+              {d.codeIntro ? <p className={styles.codeIntro}>{d.codeIntro}</p> : null}
+              <div className={styles.codeList}>
+                {d.code.map((sample) => (
+                  <CodeBlock key={sample.title} sample={sample} />
+                ))}
+              </div>
+            </section>
+          ) : null}
+
           {d?.research ? (
             <section aria-labelledby="recherches">
               <h2 id="recherches" className={`overline ${styles.sectionLabel}`}>
@@ -117,6 +132,22 @@ function DetailView({ project }: { project: Project }) {
             <div>
               <h2 className={`${styles.sheetLabel} ${styles.sheetTagsLabel}`}>{s.technologies}</h2>
               <Tags items={sheetTags} tagClassName={styles.sheetTag} />
+            </div>
+          ) : null}
+          {d && d.links.length > 0 ? (
+            <div>
+              <h2 className={`${styles.sheetLabel} ${styles.sheetTagsLabel}`}>{s.links}</h2>
+              <ul className={styles.sheetLinks}>
+                {d.links.map((l) => (
+                  <li key={l.href}>
+                    <a className={`link ${styles.sheetLink}`} href={l.href} target="_blank" rel="noopener noreferrer">
+                      {l.label}
+                      <span aria-hidden="true">↗</span>
+                      <span className="visually-hidden"> {s.externalLink}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
           ) : null}
         </aside>

@@ -48,10 +48,12 @@ Gabarit unique alimenté par `projects[]` ; APICIL est le seul rempli en détail
 1. Lien « ← Tous les projets », étiquette (contexte), h1 79 px, phrase d'introduction.
 2. Visuel pleine largeur (1152 × 460) + légende « Schéma de principe. Les captures de l'interface seront ajoutées avec l'accord d'APICIL. »
 3. Deux colonnes : à gauche « Contexte et objectif », « Réalisations » (quatre lignes numérotées), « Recherches » ; à droite une **fiche en verre** collante (`position: sticky; top: 112px`) : rôle, structure, période, intégration, technologies (balises à bordure translucide).
-4. Citation de conclusion « Ce que j'en retiens » (Space Grotesk 42 px).
-5. Pied de fiche : « ← Retour aux projets » et bouton « Me contacter ».
+4. Facultatif, rubrique « Sous le capot » (dans la colonne de gauche, après « Réalisations ») : phrase d'introduction puis **blocs de code en verre** façon documentation (`code[]` dans `content.json`). Chaque bloc : en-tête (titre Space Grotesk 16 px à gauche, nom de fichier ou nature de l'extrait en police mono 12 px à droite), code coloré (mono 13,5 px, défilement horizontal accessible au clavier), légende explicative. Langages : `java`, `json`, `toml`, `yaml`. Servent à montrer des détails techniques simplifiés (extraits réels ou simplifiés, signalés comme tels) ou une fiche de projet. Lueur d'ambiance accent derrière la liste pour donner du relief au flou.
+   La fiche en verre peut aussi porter une rubrique « Liens » (`links[]`), liens externes ouverts dans un nouvel onglet.
+5. Citation de conclusion « Ce que j'en retiens » (Space Grotesk 42 px).
+6. Pied de fiche : « ← Retour aux projets » et bouton « Me contacter ».
 
-Electra et Storm Chasing : même gabarit, **uniquement avec les faits de `content.json`**. Pas de section vide : si une rubrique n'a pas de contenu, ne pas l'afficher, et laisser un repère « À compléter » visible en développement seulement.
+Electra (rempli d'après son dépôt GitHub et sa page CurseForge, avec « Sous le capot ») et Storm Chasing : même gabarit, **uniquement avec les faits de `content.json`**. Pas de section vide : si une rubrique n'a pas de contenu, ne pas l'afficher, et laisser un repère « À compléter » visible en développement seulement.
 
 ## À propos `/a-propos`
 

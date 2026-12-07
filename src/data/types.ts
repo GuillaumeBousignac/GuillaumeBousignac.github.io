@@ -62,6 +62,26 @@ export interface ProjectDetail {
   sheet: LabelValue[];
   sheetTags: string[];
   takeaway: string;
+  links: ExternalLink[];
+  codeIntro: string;
+  code: CodeSample[];
+}
+
+export interface ExternalLink {
+  label: string;
+  href: string;
+}
+
+export type CodeLanguage = 'java' | 'json' | 'toml' | 'yaml';
+
+/** Bloc de code façon documentation : extrait réel ou simplifié, ou fiche de projet. */
+export interface CodeSample {
+  title: string;
+  /** Nom de fichier ou nature de l'extrait, affiché dans l'en-tête du bloc. */
+  label: string;
+  language: CodeLanguage;
+  code: string;
+  caption: string;
 }
 
 export interface Project {
@@ -154,6 +174,9 @@ export interface Ui {
     technologies: string;
     takeaway: string;
     sheetLabel: string;
+    code: string;
+    links: string;
+    externalLink: string;
   };
   aboutProjectsButton: string;
   timeline: { label: string; stepAria: string; prevAria: string; nextAria: string };
@@ -168,7 +191,7 @@ export interface Ui {
       itemsMedium: string[];
       itemsShort: string[];
     };
-    electra: { aria: string; production: string; storage: string; machine: string };
+    electra: { aria: string; photoAlt: string; production: string; storage: string; machine: string };
     storm: { aria: string };
   };
 }

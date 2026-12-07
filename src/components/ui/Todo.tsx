@@ -10,7 +10,7 @@ export function Todo({ note }: { note?: string }) {
   return (
     <p className={styles.todo} role="note">
       <strong>{ui.todo}</strong>
-      {note ? ` — ${note}` : null}
+      {note ? ` - ${note}` : null}
     </p>
   );
 }

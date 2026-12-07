@@ -23,6 +23,14 @@ execFileSync('magick', [
 ]);
 console.log('écrit', og);
 
+// Capture du mod Electra : WebP en plusieurs largeurs.
+const electra = resolve(root, 'assets/electra.png');
+for (const width of [640, 960, 1280, 1908]) {
+  const target = resolve(outDir, `electra-${width}.webp`);
+  execFileSync('magick', [electra, '-strip', '-resize', `${width}x`, '-quality', '80', target]);
+  console.log('écrit', target);
+}
+
 // Favicons de repli depuis public/favicon.svg : .ico (16/32/48) et icône Apple 180 px (PNG).
 const svg = resolve(root, 'public/favicon.svg');
 const tmp = [16, 32, 48].map((size) => {

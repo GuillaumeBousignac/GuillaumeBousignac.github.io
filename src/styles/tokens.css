@@ -18,9 +18,19 @@
   --row-hover: #181c21;
   --halo: 77, 148, 168;
 
+  /* Coloration syntaxique des blocs de code (contraste ≥ 4,5:1 sur le verre) */
+  --code-comment: #8b96a1;
+  --code-string: #a9cf8f;
+  --code-number: #e9b872;
+  --code-keyword: #ee9f84;
+  --code-type: #ecd49b;
+  --code-key: #8fc6dc;
+  --code-punct: #a3abb5;
+
   /* Typographie */
   --font-title: "Space Grotesk", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace;
   --fs-name: clamp(52px, 6.4vw, 92px);
   --fs-h1: clamp(42px, 5.49vw, 79px);
   --fs-h2: clamp(33px, 3.62vw, 52px);
@@ -61,8 +71,8 @@
   }
 }
 
-/* Liquid Glass — réservé à : navigation, légende du portrait, fiche projet,
-   panneau de contact, navigation basse mobile. */
+/* Liquid Glass : réservé à la navigation, la légende du portrait, la fiche projet,
+   le panneau de contact, la navigation basse mobile et les blocs de code. */
 .glass {
   background: var(--glass);
   -webkit-backdrop-filter: blur(18px) saturate(1.4);

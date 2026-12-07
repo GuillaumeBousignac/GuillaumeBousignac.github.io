@@ -66,3 +66,32 @@
     display: block;
   }
 }
+
+/* Vraie capture : mêmes proportions que les schémas qu'elle remplace, recadrée sur la scène. */
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: 50% 62%;
+}
+
+.photo_wide,
+.photo_tall {
+  aspect-ratio: 1152 / 460;
+}
+
+.photo_split {
+  aspect-ratio: 700 / 440;
+}
+
+.photo_card,
+.photo_cardSmall {
+  aspect-ratio: 640 / 260;
+}
+
+@media (max-width: 820px) {
+  .photo {
+    aspect-ratio: 350 / 170;
+  }
+}
