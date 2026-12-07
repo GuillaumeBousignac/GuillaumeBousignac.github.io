@@ -10,6 +10,8 @@ Routes : `/` (Accueil), `/projets`, `/projets/:slug` (apicil, electra, storm-cha
 
 **Pastille glissante.** Le fond de l’onglet actif est une pastille unique qui glisse vers le nouvel onglet au changement de page (0,35 s, `transform` et `width`), sur la navigation de bureau comme sur la navigation basse mobile. Pas de glissement au premier affichage ; aucune transition avec `prefers-reduced-motion`.
 
+**Zoom des images au survol.** Le portrait et les schémas de projet grossissent légèrement (×1,05, 0,5 s) dans leur cadre fixe au survol ; sur les cartes et visuels cliquables, aussi au survol du lien et au focus clavier. Uniquement sur appareils à pointeur ; désactivé avec `prefers-reduced-motion`.
+
 **Pied de page.** Filet, puis « © 2026 Guillaume Bousignac » à gauche et « Lyon · Epitech » à droite, 14 px, texte secondaire.
 
 **Bloc de contact de fin de page** (accueil, projets, détail, à propos) : filet, grand titre à gauche, bouton « Me contacter » à droite (vers `/contact`).

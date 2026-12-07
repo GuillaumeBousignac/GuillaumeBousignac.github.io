@@ -20,7 +20,7 @@
   ],
   "home": {
     "overline": "Bachelor Intelligence Artificielle · Epitech Lyon",
-    "intro": "Je conçois des assistants et des agents IA qui s'intègrent à de vrais outils : portails métier, fichiers Excel, messagerie. Durant mon stage à la DSI d'APICIL (été 2026), j'en ai développé quatre pour le portail interne.",
+    "intro": "Je conçois des solutions d'intelligence artificielle, du modèle jusqu'à l'application : LLM et IA générative, machine learning, données, automatisation et développement logiciel. Durant mon stage à la DSI d'APICIL (été 2026), j'ai développé quatre assistants et systèmes agentiques pour le portail interne.",
     "actions": {
       "projects": "Voir mes projets",
       "cv": "Télécharger le CV",
@@ -31,17 +31,17 @@
     "reperes": [
       { "label": "Formation", "value": "Bachelor IA, Epitech Lyon", "detail": "depuis septembre 2025" },
       { "label": "Expérience", "value": "Stage à la DSI d'APICIL", "detail": "1er juin – 28 août 2026" },
-      { "label": "Spécialité", "value": "Développement IA", "detail": "agents, modèles, applications" },
-      { "label": "Outils", "value": "React · TypeScript · Node.js", "detail": "Python · MCP" }
+      { "label": "Spécialité", "value": "Développement IA", "detail": "LLM, machine learning, logiciel" },
+      { "label": "Outils", "value": "Python · PyTorch · React", "detail": "TypeScript · Node.js · Docker" }
     ],
     "featuredTitle": "Réalisations choisies",
     "featuredLink": "Tous les projets →",
     "workTitle": "Ce sur quoi je travaille",
     "work": [
-      { "n": "01", "title": "Agents IA et MCP", "text": "Concevoir des agents capables d'agir sur des outils existants, comme l'agent Excel développé chez APICIL." },
-      { "n": "02", "title": "Intégration de modèles", "text": "Intégrer des modèles IA dans des applications concrètes, avec un cadre de conformité quand le contexte l'exige." },
-      { "n": "03", "title": "Applications web", "text": "React et TypeScript côté interface, Node.js côté serveur." },
-      { "n": "04", "title": "Interfaces et usages", "text": "Penser l'expérience autour du modèle : l'interface décide de ce que l'IA apporte vraiment." }
+      { "n": "01", "title": "LLM et IA générative", "text": "Assistants, agents, RAG et MCP : faire travailler un modèle de langage sur de vraies données et de vrais outils, comme l'agent Excel développé chez APICIL." },
+      { "n": "02", "title": "Machine learning", "text": "Concevoir des modèles avec PyTorch, Scikit-learn et Hugging Face, en choisissant l'approche selon le problème plutôt que l'inverse." },
+      { "n": "03", "title": "Données et automatisation", "text": "Structurer les données (PostgreSQL, MongoDB, SQLite) et automatiser des tâches métier : courriers, feuilles de calcul, comptes rendus." },
+      { "n": "04", "title": "Développement logiciel", "text": "Python, Java, C++ et le web (React, TypeScript, Node.js) : livrer l'IA dans une application complète et soignée, avec Git et Docker." }
     ],
     "closing": "Un projet, une idée, une collaboration ?",
     "closingButton": "Me contacter"
@@ -139,9 +139,10 @@
     "overline": "À propos",
     "title": "Étudiant en IA, développeur de solutions concrètes.",
     "paragraphs": [
-      "Je suis en Bachelor Intelligence Artificielle à Epitech Lyon, et je me spécialise progressivement dans le développement IA.",
-      "Mon travail porte sur les agents IA, l'intégration de modèles et les applications qui les entourent, en React, TypeScript et Node.js. Ce qui m'intéresse, c'est le moment où un modèle devient utile à quelqu'un, dans un outil qu'il utilise déjà.",
-      "À l'été 2026, mon stage à la DSI d'APICIL m'a permis de le faire pour de vrai, avec des assistants intégrés à un portail interne."
+      "Je suis en Bachelor Intelligence Artificielle à Epitech Lyon, une formation qui couvre l'intelligence artificielle, le développement logiciel et la data.",
+      "Je travaille sur toute la chaîne d'un projet IA : modèles de langage et IA générative (agents, RAG, MCP), machine learning avec PyTorch, Scikit-learn et Hugging Face, données, et les applications qui rendent tout cela utilisable, en Python, React, TypeScript et Node.js. Ce qui m'intéresse, c'est le moment où un modèle devient utile à quelqu'un, dans un outil qu'il utilise déjà.",
+      "À l'été 2026, mon stage à la DSI d'APICIL m'a permis de le faire pour de vrai : quatre assistants intégrés à un portail interne, et des recherches sur l'OCR et la génération d'images.",
+      "En dehors de l'IA, mes projets personnels en Java et en C++, un mod Minecraft et un moteur de jeu, entretiennent mes bases de développement logiciel."
     ],
     "approachTitle": "Ma manière de travailler",
     "approach": [
@@ -173,7 +174,7 @@
   ],
   "contact": {
     "overline": "Contact",
-    "title": "Parlons d'IA appliquée.",
+    "title": "Parlons d'IA et de développement.",
     "intro": "Une question, un projet, une collaboration : un message par e-mail ou LinkedIn est le moyen le plus direct.",
     "rows": [
       { "label": "E-mail", "value": "guillaume.bousignac@gmail.com", "href": "mailto:guillaume.bousignac@gmail.com", "arrow": "→" },
@@ -185,7 +186,7 @@
   "footer": { "left": "© 2026 Guillaume Bousignac", "right": "Lyon · Epitech" },
   "seo": {
     "siteTitle": "Guillaume Bousignac — Développeur IA",
-    "description": "Portfolio de Guillaume Bousignac, étudiant en Bachelor Intelligence Artificielle à Epitech Lyon : agents IA, intégration de modèles, applications web.",
+    "description": "Portfolio de Guillaume Bousignac, étudiant en Bachelor Intelligence Artificielle à Epitech Lyon : LLM et agents IA, machine learning, données et développement logiciel.",
     "pages": {
       "/": "Guillaume Bousignac — Développeur IA",
       "/projets": "Projets — Guillaume Bousignac",

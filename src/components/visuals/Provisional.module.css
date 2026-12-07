@@ -4,6 +4,20 @@
   background: var(--surface-2);
 }
 
+/* Zoom au survol : l'image grossit dans son cadre (overflow: hidden).
+   Uniquement sur appareils à pointeur, et sans mouvement si réduit. */
+.media {
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .frame:hover .media,
+  a:hover .media,
+  a:focus-visible .media {
+    transform: scale(1.05);
+  }
+}
+
 .svg {
   width: 100%;
   height: auto;

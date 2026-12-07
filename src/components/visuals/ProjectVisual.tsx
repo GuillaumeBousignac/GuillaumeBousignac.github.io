@@ -35,7 +35,7 @@ export function ProjectVisual({ id, size, className = '', decorative = false }: 
   // Variante bureau, et variante mobile (maquette 390 px, plus lisible) sur écran étroit.
   return (
     <div className={`${styles.frame} ${size === 'cardSmall' ? styles.small : ''} ${className}`}>
-      <div {...a11y}>
+      <div className={styles.media} {...a11y}>
         <div className={styles.desktopOnly}>{render(id, size)}</div>
         <div className={styles.mobileOnly}>{render(id, 'mobile')}</div>
       </div>

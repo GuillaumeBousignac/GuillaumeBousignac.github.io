@@ -18,6 +18,18 @@
   filter: grayscale(0.25) contrast(1.05) brightness(0.78);
 }
 
+/* Zoom au survol : l'image grossit dans son cadre (overflow: hidden).
+   Uniquement sur appareils à pointeur, et sans mouvement si réduit. */
+.img {
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .frame:hover .img {
+    transform: scale(1.05);
+  }
+}
+
 /* Légende : recette du verre, légèrement plus transparente que la navigation (maquette). */
 .caption {
   position: absolute;
